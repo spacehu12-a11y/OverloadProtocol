@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:yousandi.cn,2023:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 561677665e71b364db055f2fa6433b5d, type: 3}
+  m_Name: lockdown
+  m_EditorClassIdentifier: 
+  id: lockdown
+  displayName: "\u7AEF\u53E3\u5C01\u9501"
+  description: "\u672C\u8F6E\u8DF3\u8FC7\u4F60\u7684\u5361\u5E26\u9009\u62E9\uFF1A\u4E0D\u589E\u52A0\u540C\u5316\u503C\uFF0C\u4E5F\u4E0D\u83B7\u5F97\u672C\u8F6E\u5361\u5E26\uFF1B\u88C1\u51B3\u8005\u4ECD\u4F1A\u9009\u62E9\u3002"
+  cost: 0
+  effect: 7
+  value: 0
+  drawCount: 0
+  icon: {fileID: 21300000, guid: 1d80cf98280eb3e46ab44d02a47e49b0, type: 3}
+  accentColor: {r: 0.76862746, g: 0.57254905, b: 1, a: 1}

@@ -1,0 +1,30 @@
+# Unity / Tuanjie generated folders
+/source/[Ll]ibrary/
+/source/[Tt]emp/
+/source/[Oo]bj/
+/source/[Ll]ogs/
+/source/[Uu]serSettings/
+/source/[Bb]uild/
+/source/[Bb]uilds/
+/source/[Mm]emoryCaptures/
+/source/[Rr]ecordings/
+/source/.vs/
+/source/.idea/
+/source/*.csproj
+/source/*.sln
+/source/*.suo
+/source/*.user
+/source/*.pidb
+/source/*.booproj
+/source/*.svd
+/source/*.pdb
+/source/*.mdb
+/source/*.opendb
+/source/*.VC.db
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
